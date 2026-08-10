@@ -23,3 +23,4 @@ For apex `sora.qd.je`, GitHub Pages commonly uses these A records:
 Follow the exact DNS values GitHub shows if they differ.
 
 This site intentionally has no connection to the bot backend or database.
+Webhook test
